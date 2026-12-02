@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kwiaty na Mokotowskiej – sklep z kwiatami w Warszawie</title>
+<meta name="description" content="Bukiety cięte, rośliny doniczkowe i kompozycje w szkle. Mokotowska 49, Warszawa. Dostawa w 2 godziny, darmowa od 250 zł.">
+<meta name="theme-color" content="#F7F5F0">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Kwiaty na Mokotowskiej – sklep z kwiatami w Warszawie">
+<meta property="og:description" content="Dostawa w Warszawie w 2h, darmowa od 250 zł. Odbiór na ul. Mokotowskiej 49.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=70">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%233F4E3A'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap&subset=latin-ext" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{cream:'#F7F5F0',ivory:'#EFECE4',moss:'#3F4E3A',ink:'#242B22',honey:'#9A7B4F',honeyd:'#6F5632'},fontFamily:{serif:['Fraunces','Georgia','serif'],sans:['"Plus Jakarta Sans"','system-ui','sans-serif']}}}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Florist","name":"Kwiaty na Mokotowskiej","telephone":"+48502410890","address":{"@type":"PostalAddress","streetAddress":"ul. Mokotowska 49","postalCode":"00-542","addressLocality":"Warszawa","addressCountry":"PL"},"geo":{"@type":"GeoCoordinates","latitude":52.2238,"longitude":21.0185},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:30","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"16:00"}]}
+</script>
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:#F7F5F0;color:#242B22}
+:focus-visible{outline:2px solid #3F4E3A;outline-offset:2px;border-radius:4px}
+.ph{background:linear-gradient(135deg,#E3DFD2,#EFECE4 60%,#d9dfd0);position:relative;overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.65rem 1.1rem;border-radius:.6rem;font-weight:600;font-size:.9rem;transition:background .2s,color .2s}
+.b1{background:#3F4E3A;color:#fff}.b1:hover{background:#242B22}
+.b2{border:1.5px solid #3F4E3A;color:#3F4E3A}.b2:hover{background:#3F4E3A;color:#fff}
+.chip{border:1px solid #cfcab9;border-radius:999px;padding:.45rem 1rem;font-size:.875rem;font-weight:500;background:#F7F5F0;transition:background .2s,color .2s}
+.chip:hover{background:#EFECE4}
+.chip[aria-pressed=true]{background:#3F4E3A;border-color:#3F4E3A;color:#fff}
+.vr{border:1px solid #cfcab9;border-radius:.5rem;padding:.3rem .6rem;font-size:.78rem;font-weight:500;background:#fff}
+.vr[aria-pressed=true]{background:#3F4E3A;border-color:#3F4E3A;color:#fff}
+.cat{display:block;width:100%;text-align:left;padding:.5rem .75rem;border-radius:.5rem;font-size:.9rem;font-weight:500}
+.cat:hover{background:#EFECE4}.cat[aria-pressed=true]{background:#3F4E3A;color:#fff}
+.fld{width:100%;background:#fff;border:1px solid #d6d1c2;border-radius:.5rem;padding:.6rem .8rem;font-size:.92rem}
+.fld:focus{outline:2px solid #3F4E3A;border-color:transparent}
+.hp{position:absolute;left:-9999px;height:0;width:0;opacity:0}
+.card{background:#EFECE4;border-radius:.9rem;overflow:hidden;display:flex;flex-direction:column;position:relative;animation:fu .55s ease both;transition:transform .35s ease,box-shadow .35s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 28px -14px rgba(36,43,34,.35)}
+.card:hover .ph img{transform:scale(1.06)}
+@keyframes fu{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pulse{40%{transform:scale(1.12)}}
+.pulse{animation:pulse .45s ease}
+.plus1{position:absolute;right:1rem;bottom:4.2rem;background:#3F4E3A;color:#fff;font-size:.78rem;font-weight:600;padding:.25rem .6rem;border-radius:999px;pointer-events:none;animation:up 1.1s ease-out forwards}
+@keyframes up{0%{opacity:0;transform:translateY(6px)}20%{opacity:1}100%{opacity:0;transform:translateY(-34px)}}
+.dr{visibility:hidden;transform:translateX(100%);transition:transform .4s cubic-bezier(.2,.7,.2,1),visibility .4s}
+.dr.open{visibility:visible;transform:none}
+.ov{visibility:hidden;opacity:0;transition:opacity .35s,visibility .35s}.ov.open{visibility:visible;opacity:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.pulse,.plus1{animation:none}.card:hover{transform:none}.card:hover .ph img{transform:none}*{transition-duration:.01ms!important}.plus1{opacity:1}}
+</style>
+</head>
+<body class="font-sans antialiased">
+<a href="#katalog" class="sr-only focus:not-sr-only focus:fixed focus:z-[100] focus:top-2 focus:left-2 bg-ink text-white px-4 py-2 rounded">Przejdź do katalogu</a>
+<p id="live" class="sr-only" aria-live="polite"></p>
+
+<header class="sticky top-0 z-30 bg-cream/95 backdrop-blur border-b border-ink/10">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center gap-x-5 gap-y-2">
+    <a href="#top" class="order-1 font-serif font-semibold text-lg md:text-xl leading-none">KWIATY NA MOKOTOWSKIEJ</a>
+    <div class="order-3 md:order-2 w-full md:w-auto md:flex-1 md:max-w-md md:mx-auto">
+      <label for="q" class="sr-only">Szukaj po nazwie lub składzie</label>
+      <input id="q" type="search" class="fld !py-2" placeholder="Szukaj: piwonie, tulipany, monstera…" autocomplete="off">
+    </div>
+    <button id="cartBtn" class="order-2 md:order-3 ml-auto md:ml-0 btn b1" aria-haspopup="dialog">Koszyk <span id="cn" class="bg-white/20 rounded-full px-2 text-xs">0</span><span id="cs">0 zł</span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="bg-ivory text-center px-4 pt-9 pb-7" aria-labelledby="h1">
+  <h1 id="h1" class="font-serif font-semibold text-3xl md:text-5xl leading-tight max-w-3xl mx-auto">Świeże kwiaty z Mokotowskiej, u Ciebie w 2 godziny.</h1>
+  <p class="mt-3 text-ink/70">Wybierz okazję, a pokażemy pasujące bukiety i rośliny.</p>
+  <div id="pills" class="mt-5 flex flex-wrap justify-center gap-2" role="group" aria-label="Szybkie okazje"></div>
+</section>
+<div class="bg-moss text-white text-sm">
+  <ul class="max-w-7xl mx-auto px-4 py-2.5 flex flex-wrap justify-center gap-x-8 gap-y-1 font-medium">
+    <li>Dostawa w Warszawie w 2h</li><li>Darmowa dostawa od 250 zł</li><li>Odbiór na ul. Mokotowskiej 49</li>
+  </ul>
+</div>
+
+<section id="katalog" class="max-w-7xl mx-auto px-4 py-8 grid lg:grid-cols-[220px_1fr] gap-8" aria-labelledby="h2">
+  <aside class="lg:sticky lg:top-24 self-start grid gap-6" aria-label="Filtry">
+    <h2 id="h2" class="font-serif font-semibold text-2xl">Katalog</h2>
+    <div><p class="text-sm font-semibold mb-2">Kategoria</p><div id="cats" class="grid gap-1 grid-cols-2 lg:grid-cols-1"></div></div>
+    <div><p class="text-sm font-semibold mb-2">Okazja</p><div id="occ" class="flex flex-wrap gap-2"></div></div>
+    <label class="text-sm font-semibold">Sortowanie
+      <select id="sort" class="fld mt-2 font-normal"><option value="rec">Polecane</option><option value="asc">Cena: od najniższej</option><option value="desc">Cena: od najwyższej</option></select></label>
+  </aside>
+  <div>
+    <p id="info" class="text-sm text-ink/70 mb-4" aria-live="polite"></p>
+    <div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+  </div>
+</section>
+
+<section class="bg-ivory" aria-labelledby="h3">
+  <div class="grid md:grid-cols-12">
+    <div class="md:col-span-5 ph min-h-[260px] md:min-h-[380px]"><img loading="lazy" src="https://images.unsplash.com/photo-1457089328109-e5d9bd499191?auto=format&fit=crop&w=1000&q=70" alt="Pracownia florystyczna na Mokotowskiej" onerror="this.remove()"></div>
+    <div class="md:col-span-7 px-5 md:px-12 py-10 flex flex-col justify-center">
+      <h2 id="h3" class="font-serif font-semibold text-3xl">Jak działamy i dostawa</h2>
+      <p class="mt-3 text-ink/75 max-w-xl">Kwiaty odbieramy z hurtowni codziennie rano. Kurier jedzie dopiero wtedy, gdy zaakceptujesz zdjęcie gotowego bukietu.</p>
+      <ol class="mt-6 grid grid-cols-3 gap-3 sm:gap-6 text-sm">
+        <li><span class="font-serif text-3xl text-honey">1</span><p class="font-semibold mt-1">Wybierasz</p><p class="text-ink/70">Bukiet lub roślinę z katalogu i termin.</p></li>
+        <li><span class="font-serif text-3xl text-honey">2</span><p class="font-semibold mt-1">Układamy</p><p class="text-ink/70">Dostajesz zdjęcie gotowego bukietu.</p></li>
+        <li><span class="font-serif text-3xl text-honey">3</span><p class="font-semibold mt-1">Dostarczamy</p><p class="text-ink/70">W Warszawie w 2h albo odbierasz osobiście.</p></li>
+      </ol>
+      <p class="mt-6 text-sm"><strong>Koszt:</strong> dostawa 25 zł, od 250 zł gratis. Odbiór osobisty na Mokotowskiej 49 kosztuje 0 zł.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="kontakt" class="max-w-7xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8 text-sm" aria-label="Kontakt">
+  <address class="not-italic leading-relaxed">
+    <p class="font-serif font-semibold text-xl">Kwiaty na Mokotowskiej</p>
+    <p class="mt-2">ul. Mokotowska 49, 00-542 Warszawa</p>
+    <p><a class="underline" href="tel:+48502410890">+48 502 410 890</a></p>
+    <p class="mt-3 text-ink/75">Pn–Pt 8:30–20:00<br>Sb 9:00–19:00<br>Nd 10:00–16:00</p>
+    <div class="mt-4 flex gap-3"><a class="btn b1" href="https://wa.me/48502410890" target="_blank" rel="noopener">WhatsApp</a><a class="btn b2" href="tel:+48502410890">Zadzwoń</a></div>
+  </address>
+  <div class="md:col-span-2 rounded-xl overflow-hidden border border-ink/10 h-56 md:h-auto min-h-[220px]"><iframe title="Mapa: ul. Mokotowska 49, Warszawa" class="w-full h-full min-h-[220px]" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=21.0135%2C52.2218%2C21.0235%2C52.2258&amp;layer=mapnik&amp;marker=52.2238%2C21.0185"></iframe></div>
+  <p class="md:col-span-3 text-ink/60 border-t border-ink/10 pt-4">© <span id="yr"></span> Kwiaty na Mokotowskiej · Warszawa</p>
+</footer>
+
+<!-- Koszyk -->
+<div id="ov" class="ov fixed inset-0 z-40 bg-ink/40 backdrop-blur-sm"></div>
+<aside id="dr" class="dr fixed inset-y-0 right-0 z-50 w-full max-w-md bg-ivory shadow-2xl flex flex-col" role="dialog" aria-modal="true" aria-labelledby="dt" tabindex="-1">
+  <div class="flex items-center justify-between px-5 py-4 border-b border-ink/10"><h2 id="dt" class="font-serif font-semibold text-2xl">Koszyk</h2><button id="dx" class="p-2 text-2xl leading-none" aria-label="Zamknij koszyk">×</button></div>
+  <div class="flex-1 overflow-y-auto px-5 py-4">
+    <div id="p1">
+      <ul id="cl" class="divide-y divide-ink/10"></ul>
+      <p id="empty" class="text-ink/70">Koszyk jest pusty. Wybierz coś z katalogu.</p>
+      <div id="cx" class="mt-5 grid gap-4">
+        <label class="text-sm">Bilecik z życzeniami (gratis)<textarea id="note" class="fld mt-1" rows="2" maxlength="250"></textarea></label>
+        <fieldset class="text-sm"><legend class="font-semibold mb-1">Odbiór zamówienia</legend>
+          <label class="flex items-center gap-2 py-1"><input type="radio" name="dm" value="d" checked class="accent-[#3F4E3A]"> Dostawa w Warszawie (+25 zł, od 250 zł gratis)</label>
+          <label class="flex items-center gap-2 py-1"><input type="radio" name="dm" value="o" class="accent-[#3F4E3A]"> Odbiór osobisty, Mokotowska 49 (0 zł)</label></fieldset>
+        <p id="hint" class="text-sm text-honeyd"></p>
+        <dl class="text-sm grid grid-cols-2 gap-y-1"><dt>Suma częściowa</dt><dd id="t1" class="text-right"></dd><dt>Dostawa</dt><dd id="t2" class="text-right"></dd><dt class="font-semibold text-base">Razem</dt><dd id="t3" class="text-right font-semibold text-lg"></dd></dl>
+        <button id="go" class="btn b1 w-full">Przejdź do zamówienia</button>
+      </div>
+    </div>
+    <form id="of" class="hidden grid gap-3" novalidate>
+      <button type="button" id="back" class="text-sm underline justify-self-start">← Wróć do koszyka</button>
+      <input class="hp" type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="grid grid-cols-2 gap-3"><label class="text-sm">Imię<input class="fld mt-1" name="name" required autocomplete="given-name"></label><label class="text-sm">Telefon<input class="fld mt-1" name="phone" type="tel" required autocomplete="tel"></label></div>
+      <div class="grid grid-cols-2 gap-3"><label class="text-sm">Data<input class="fld mt-1" type="date" name="date" id="fd" required></label><label class="text-sm">Godziny<select class="fld mt-1" name="slot"><option>9:00–12:00</option><option>12:00–16:00</option><option>16:00–20:00</option></select></label></div>
+      <label class="text-sm" id="aw">Adres dostawy w Warszawie<input class="fld mt-1" name="address" autocomplete="street-address" placeholder="ulica, numer, mieszkanie"></label>
+      <label class="flex gap-2 text-sm items-start"><input type="checkbox" name="rodo" required class="mt-1 accent-[#3F4E3A]"> Zgadzam się na przetwarzanie danych w celu realizacji zamówienia (RODO).</label>
+      <p id="err" class="text-sm text-[#9a3b2f] min-h-[1.25rem]" role="alert"></p>
+      <button class="btn b1 w-full">Złóż zamówienie</button>
+    </form>
+  </div>
+</aside>
+<div id="toast" class="fixed left-1/2 -translate-x-1/2 bottom-6 z-[60] hidden bg-ink text-white rounded-xl px-5 py-3 text-sm max-w-[92vw] shadow-lg" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+'use strict';
+const ACCESS_KEY='YOUR_ACCESS_KEY';
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const zl=n=>n+' zł';
+const U=(id,w)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=70`;
+const CATS=[['all','Wszystkie'],['cut','Bukiety cięte'],['pot','Rośliny doniczkowe'],['glass','Kompozycje w szkle i pudełkach']];
+const OCC=[['urodziny','Na urodziny'],['prezent','Na prezent'],['dom','Do domu']];
+const PILLS=[['Na urodziny','occ','urodziny'],['Do wazonu','cat','cut'],['Rośliny','cat','pot'],['Na prezent','occ','prezent']];
+const P=[
+ {id:1,n:'Polna łąka',c:'cut',o:['urodziny','prezent'],t:'Dziś rano',d:'Rumianek, gipsówka, ostróżki i trawy ozdobne. Skład zmienia się z sezonem.',v:[['Standard',149],['Duży',195],['Z wazonem',249]],i:'1490750967868-88aa4486c946',r:3},
+ {id:2,n:'Kremowe piwonie',c:'cut',o:['urodziny','prezent'],t:'Sezonowe',d:'Piwonie z różami angielskimi i ranunkulusami. Dłużej kwitną w chłodnym miejscu.',v:[['15 łodyg',195],['25 łodyg',249],['35 łodyg',310]],i:'1563241527-3004b7be0ffd',r:2},
+ {id:3,n:'Róże ekwadorskie',c:'cut',o:['urodziny','prezent'],t:'Dziś rano',d:'Róże o długich łodygach w papierze rzemieślniczym. Wytrzymają do 10 dni.',v:[['11 róż',149],['21 róż',195],['31 róż z wazonem',310]],i:'1518895949257-7621c3c786d7',r:1},
+ {id:4,n:'Tulipany holenderskie',c:'cut',o:['dom'],t:'Sezonowe',d:'Tulipany w jednym kolorze lub mieszance. Podlewaj często, bo dużo piją.',v:[['15 sztuk',149],['25 sztuk',195],['25 z wazonem',249]],i:'1455659817273-f96807779a8a',r:6},
+ {id:5,n:'Słoneczniki z eukaliptusem',c:'cut',o:['urodziny'],t:'Dziś rano',d:'Słoneczniki, eukaliptus i trawy. Pachnie świeżo, dobrze znosi ciepło.',v:[['Standard',149],['Duży',195],['Z wazonem',249]],i:'1561181286-d3fee7d55364',r:5},
+ {id:6,n:'Monstera deliciosa',c:'pot',o:['dom'],t:'Roślina',d:'Efektowne, dziurkowane liście. Jasne miejsce bez ostrego słońca, umiarkowane podlewanie.',v:[['Doniczka 12 cm',89],['Doniczka 17 cm',149],['Doniczka 24 cm',249]],i:'1485955900006-10f4d324d411',r:7},
+ {id:7,n:'Storczyk Phalaenopsis',c:'pot',o:['prezent','dom'],t:'Roślina',d:'Biały storczyk w przezroczystej doniczce. Kwitnie nawet 3 miesiące.',v:[['1 pęd',99],['2 pędy',149],['2 pędy, osłonka ceramiczna',195]],i:'1459411552884-841db9b3cc2a',r:4},
+ {id:8,n:'Mini ogród w szkle',c:'glass',o:['prezent','dom'],t:'Rękodzieło',d:'Florarium z mchem, paprociami i fittonią w szklanym naczyniu. Wystarczy zraszać.',v:[['Mały',149],['Średni',195],['Duży',249]],i:'1416879595882-3373a0480b5b',r:8},
+ {id:9,n:'Flower box „Podziękowanie”',c:'glass',o:['prezent','urodziny'],t:'Dziś rano',d:'Róże i eustomy w okrągłym pudełku z gąbką florystyczną. Gotowe do wręczenia.',v:[['Standard',149],['Duży',195],['Premium',249]],i:'1508610048659-a06b669e3321',r:9}
+];
+const state={cat:'all',occ:null,q:'',sort:'rec',sel:{},mode:'d'};
+const cart=new Map();
+const byId=id=>P.find(p=>p.id===id);
+const price=p=>p.v[state.sel[p.id]||0][1];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+$('#yr').textContent=new Date().getFullYear();
+let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.remove('hidden');clearTimeout(tt);tt=setTimeout(()=>t.classList.add('hidden'),6000)};
+
+// Filtry
+function paint(){
+  $('#pills').innerHTML=PILLS.map(([l,t,k])=>`<button class="chip" data-pill="${t}:${k}" aria-pressed="${t==='cat'?(state.cat===k&&!state.occ):state.occ===k}">${l}</button>`).join('');
+  $('#cats').innerHTML=CATS.map(([k,l])=>`<button class="cat" data-cat="${k}" aria-pressed="${state.cat===k}">${l}</button>`).join('');
+  $('#occ').innerHTML=OCC.map(([k,l])=>`<button class="chip" data-occ="${k}" aria-pressed="${state.occ===k}">${l}</button>`).join('');
+}
+document.addEventListener('click',e=>{
+  const pl=e.target.closest('[data-pill]');
+  if(pl){const[t,k]=pl.dataset.pill.split(':');
+    if(t==='cat'){state.cat=(state.cat===k&&!state.occ)?'all':k;state.occ=null}else{state.occ=state.occ===k?null:k;state.cat='all'}
+    paint();renderGrid();if(!reduce)$('#katalog').scrollIntoView({behavior:'smooth'});return}
+  const c=e.target.closest('[data-cat]');if(c){state.cat=c.dataset.cat;paint();renderGrid();return}
+  const o=e.target.closest('[data-occ]');if(o){state.occ=state.occ===o.dataset.occ?null:o.dataset.occ;paint();renderGrid()}
+});
+$('#q').oninput=e=>{state.q=e.target.value.trim().toLowerCase();renderGrid()};
+$('#sort').onchange=e=>{state.sort=e.target.value;renderGrid()};
+
+// Katalog
+function act(p){
+  const k=p.id+':'+(state.sel[p.id]||0),q=cart.get(k)||0;
+  return q?`<div class="flex items-center justify-between gap-2"><div class="flex items-center border border-moss rounded-lg bg-white" role="group" aria-label="Ilość: ${p.n}"><button class="px-3.5 py-2" data-dec="${k}" aria-label="Zmniejsz ilość">−</button><span class="px-2 font-semibold min-w-[1.5rem] text-center">${q}</span><button class="px-3.5 py-2" data-inc="${k}" aria-label="Zwiększ ilość">+</button></div><span class="text-xs text-honeyd font-medium">w koszyku</span></div>`
+   :`<button class="btn b1 w-full" data-add="${k}">Dodaj do koszyka</button>`;
+}
+function card(p,i){
+  const s=state.sel[p.id]||0;
+  return `<article class="card" id="c${p.id}" style="animation-delay:${i*50}ms">
+   <div class="ph aspect-[4/3]"><img loading="lazy" src="${U(p.i,600)}" alt="${p.n}" onerror="this.remove()"><span class="absolute left-2 top-2 bg-cream/95 text-honeyd text-xs font-semibold rounded-full px-2.5 py-1">${p.t}</span></div>
+   <div class="p-4 flex flex-col gap-3 flex-1">
+    <h3 class="font-serif font-semibold text-xl leading-snug">${p.n}</h3>
+    <p class="text-sm text-ink/75 flex-1">${p.d}</p>
+    <div class="flex flex-wrap gap-1.5" role="group" aria-label="Wariant: ${p.n}">${p.v.map((v,j)=>`<button class="vr" data-v="${p.id}:${j}" aria-pressed="${j===s}">${v[0]}</button>`).join('')}</div>
+    <p class="font-semibold text-xl text-honey" id="pr${p.id}">${zl(p.v[s][1])}</p>
+    <div id="ac${p.id}">${act(p)}</div></div></article>`;
+}
+function renderGrid(){
+  const L=P.filter(p=>(state.cat==='all'||p.c===state.cat)&&(!state.occ||p.o.includes(state.occ))&&(!state.q||(p.n+' '+p.d).toLowerCase().includes(state.q)));
+  if(state.sort==='asc')L.sort((a,b)=>price(a)-price(b));else if(state.sort==='desc')L.sort((a,b)=>price(b)-price(a));else L.sort((a,b)=>a.r-b.r);
+  $('#grid').innerHTML=L.map(card).join('');
+  $('#info').textContent=L.length?`Pozycji: ${L.length}`:'Nic nie znaleziono. Zmień filtr lub wyszukiwaną frazę.';
+}
+function flash(p){
+  const c=$('#c'+p.id);if(!c)return;
+  const s=document.createElement('span');s.className='plus1';s.setAttribute('aria-hidden','true');s.textContent='+1 dodano';c.appendChild(s);
+  setTimeout(()=>s.remove(),1200);
+}
+$('#grid').onclick=e=>{
+  const v=e.target.closest('[data-v]');
+  if(v){const[id,j]=v.dataset.v.split(':').map(Number),p=byId(id);state.sel[id]=j;$$(`[data-v^="${id}:"]`,$('#c'+id)).forEach(b=>b.setAttribute('aria-pressed',String(b===v)));$('#pr'+id).textContent=zl(p.v[j][1]);$('#ac'+id).innerHTML=act(p);return}
+  const a=e.target.closest('[data-add],[data-inc],[data-dec]');if(!a)return;
+  const k=a.dataset.add||a.dataset.inc||a.dataset.dec,id=+k.split(':')[0],p=byId(id),dq=a.dataset.dec?-1:1;
+  change(k,dq);
+  if(dq>0){flash(p);$('#live').textContent='Dodano do koszyka: '+p.n}
+  $('#ac'+id).innerHTML=act(p);
+  const n=$('#ac'+id+' button');n&&n.focus();
+};
+
+// Koszyk
+function change(k,dq){const q=(cart.get(k)||0)+dq;q>0?cart.set(k,q):cart.delete(k);paintCart(dq>0)}
+const lines=()=>[...cart].map(([k,q])=>{const[id,j]=k.split(':').map(Number),p=byId(id);return{k,p,q,vn:p.v[j][0],u:p.v[j][1]}});
+function totals(){const L=lines(),sub=L.reduce((a,l)=>a+l.u*l.q,0),fee=(!L.length||state.mode==='o'||sub>=250)?0:25;return{L,sub,fee,tot:sub+fee,n:L.reduce((a,l)=>a+l.q,0)}}
+function paintCart(pulse){
+  const t=totals(),b=$('#cartBtn');
+  $('#cn').textContent=t.n;$('#cs').textContent=zl(t.sub);
+  if(pulse&&!reduce){b.classList.remove('pulse');void b.offsetWidth;b.classList.add('pulse')}
+  $('#cl').innerHTML=t.L.map(l=>`<li class="py-3 flex gap-3 justify-between"><div><p class="font-semibold">${l.p.n}</p><p class="text-sm text-ink/70">${l.vn} · ${zl(l.u)} / szt.</p>
+   <div class="mt-2 flex items-center gap-3"><div class="flex items-center border border-moss rounded-lg bg-white" role="group" aria-label="Ilość: ${l.p.n}"><button class="px-3 py-1" data-cdec="${l.k}" aria-label="Zmniejsz ilość">−</button><span class="px-2 text-sm font-semibold">${l.q}</span><button class="px-3 py-1" data-cinc="${l.k}" aria-label="Zwiększ ilość">+</button></div><button class="text-xs underline" data-crm="${l.k}">Usuń</button></div></div><p class="font-semibold whitespace-nowrap">${zl(l.u*l.q)}</p></li>`).join('');
+  $('#empty').hidden=t.L.length>0;$('#cx').classList.toggle('hidden',!t.L.length);
+  $('#t1').textContent=zl(t.sub);$('#t2').textContent=zl(t.fee);$('#t3').textContent=zl(t.tot);
+  $('#hint').textContent=state.mode==='d'&&t.sub<250&&t.sub>0?`Do darmowej dostawy brakuje ${zl(250-t.sub)}.`:'';
+  if(!t.L.length)showStep(1);
+}
+$('#cl').onclick=e=>{const b=e.target.closest('[data-cinc],[data-cdec],[data-crm]');if(!b)return;
+  const k=b.dataset.cinc||b.dataset.cdec||b.dataset.crm;
+  if(b.dataset.crm){cart.delete(k);paintCart()}else change(k,b.dataset.cdec?-1:1);
+  const id=+k.split(':')[0],a=$('#ac'+id);if(a)a.innerHTML=act(byId(id));
+};
+$$('[name=dm]').forEach(r=>r.onchange=e=>{state.mode=e.target.value;if(state.mode!=='d')of.address.value='';$('#aw').hidden=state.mode!=='d';paintCart()});
+
+// Szuflada
+const dr=$('#dr'),ov=$('#ov'),of=$('#of');let last=null;
+function showStep(n){$('#p1').hidden=n!==1;of.classList.toggle('hidden',n!==2)}
+function openDr(){last=document.activeElement;dr.classList.add('open');ov.classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>$('#dx').focus(),50)}
+function closeDr(){dr.classList.remove('open');ov.classList.remove('open');document.body.style.overflow='';last&&last.focus()}
+$('#cartBtn').onclick=()=>{showStep(1);openDr()};$('#dx').onclick=closeDr;ov.onclick=closeDr;
+$('#go').onclick=()=>{showStep(2);of.name.focus()};$('#back').onclick=()=>showStep(1);
+document.addEventListener('keydown',e=>{
+  if(!dr.classList.contains('open'))return;
+  if(e.key==='Escape')closeDr();
+  if(e.key==='Tab'){const f=$$('button,a[href],input,select,textarea',dr).filter(x=>x.offsetParent&&!x.classList.contains('hp'));if(!f.length)return;const a=f[0],z=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===a){z.focus();e.preventDefault()}else if(!e.shiftKey&&document.activeElement===z){a.focus();e.preventDefault()}}
+});
+
+// Zamówienie
+const t0=new Date();t0.setMinutes(t0.getMinutes()-t0.getTimezoneOffset());$('#fd').min=t0.toISOString().slice(0,10);
+async function send(p){
+  if(p.botcheck)return{ok:true,demo:true};
+  if(ACCESS_KEY==='YOUR_ACCESS_KEY'){try{localStorage.setItem('kwiatyMokotowska:lastOrder',JSON.stringify({...p,savedAt:new Date().toISOString()}))}catch(_){}return{ok:true,demo:true}}
+  const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:ACCESS_KEY,subject:'Nowe zamówienie – Kwiaty na Mokotowskiej',from_name:'Kwiaty na Mokotowskiej',...p})});
+  return{ok:!!(await r.json()).success,demo:false};
+}
+of.addEventListener('submit',async e=>{
+  e.preventDefault();const er=$('#err');er.textContent='';
+  const bad=(m,el)=>{er.textContent=m;el.focus()},t=totals();
+  if(!t.L.length)return bad('Koszyk jest pusty.',$('#back'));
+  if(!of.name.value.trim())return bad('Podaj imię.',of.name);
+  if(!/^(\+?48)?\d{9}$/.test(of.phone.value.replace(/[\s-]/g,'')))return bad('Podaj poprawny numer telefonu, np. 502 410 890.',of.phone);
+  if(!of.date.value)return bad('Wybierz datę dostawy lub odbioru.',of.date);
+  if(state.mode==='d'&&!of.address.value.trim())return bad('Podaj adres dostawy w Warszawie.',of.address);
+  if(!of.rodo.checked)return bad('Zaznacz zgodę RODO, aby złożyć zamówienie.',of.rodo);
+  const btn=$('button:last-of-type',of);btn.disabled=true;
+  const items=t.L.map(l=>`${l.p.n} (${l.vn}) ×${l.q} = ${zl(l.u*l.q)}`).join('; ');
+  try{
+    const r=await send({name:of.name.value,phone:of.phone.value,mode:state.mode==='d'?'Dostawa w Warszawie':'Odbiór osobisty',address:state.mode==='d'?of.address.value:'',date:of.date.value,slot:of.slot.value,card:$('#note').value,items,subtotal:zl(t.sub),delivery:zl(t.fee),total:zl(t.tot),botcheck:of.botcheck.value});
+    if(r.ok){toast(`Dziękujemy, ${of.name.value.trim()}! Zamówienie: ${t.n} szt., razem ${zl(t.tot)}.`+(r.demo?' (tryb demo – zapisano lokalnie)':''));
+      cart.clear();of.reset();$('#note').value='';closeDr();paintCart();renderGrid()}
+    else er.textContent='Nie udało się wysłać. Zadzwoń: +48 502 410 890.';
+  }catch(_){er.textContent='Brak połączenia. Spróbuj ponownie lub zadzwoń: +48 502 410 890.'}
+  btn.disabled=false;
+});
+
+paint();renderGrid();paintCart();
+})();
+</script>
+</body>
+</html>
